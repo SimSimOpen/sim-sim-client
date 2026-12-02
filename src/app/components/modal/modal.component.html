@@ -7,7 +7,7 @@
 
     <div
       #modalBody
-      class="relative bg-gray-100 rounded-lg shadow-xl max-w-6xl w-full z-10 transform transition-all pointer-events-auto"
+      class="relative bg-gray-100 rounded-lg shadow-xl max-w-6xl w-full min-w-0 overflow-x-hidden z-10 transform transition-all pointer-events-auto"
       (click)="$event.stopPropagation()"
     >
       @if (showCloseButton) {

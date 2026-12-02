@@ -20,7 +20,7 @@ const BUTTON_CLASSES =
 @Component({
   selector: 'app-listing-actions',
   imports: [TranslatePipe],
-  host: { class: 'flex items-center gap-3' },
+  host: { class: 'flex flex-wrap items-center gap-2 sm:gap-3' },
   template: `
     <button type="button" [class]="buttonClasses" (click)="share()">
       <svg
